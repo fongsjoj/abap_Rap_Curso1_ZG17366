@@ -1,0 +1,4 @@
+@EndUserText.label: 'Employee SD zg17366'
+define service Z_SD_EMPL_ZG17366 {
+  expose z_c_empl_zg17366 as Employee;
+}
